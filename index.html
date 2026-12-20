@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Racing 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game">
+
+    <div id="startScreen" class="screen">
+        <h1>STREET RACING 3D</h1>
+        <p>Drive fast. Avoid traffic. Survive!</p>
+        <button id="startBtn">START</button>
+    </div>
+
+    <div id="hud" class="hidden">
+
+        <div id="gameControls">
+            <button id="pauseBtn">⏸ PAUSE</button>
+            <button id="playBtn">▶ PLAY</button>
+            <button id="topRestartBtn">↻ RESTART</button>
+        </div>
+
+        <div id="stats">
+            <div>TIME: <span id="time">60</span></div>
+            <div>DISTANCE: <span id="distance">0</span> m</div>
+            <div>LEVEL: <span id="level">1</span></div>
+            <div>SPEED: <span id="speed">44</span></div>
+        </div>
+
+    </div>
+
+    <div id="pauseMenu" class="screen hidden">
+        <h1>PAUSED</h1>
+        <button id="resumeBtn">RESUME</button>
+        <button id="pauseRestartBtn">RESTART</button>
+    </div>
+
+    <div id="gameOverScreen" class="screen hidden">
+        <h1 id="gameOverTitle">RACE OVER</h1>
+        <p id="gameOverMessage">Try again!</p>
+        <button id="restartBtn">RESTART</button>
+    </div>
+
+</div>
+
+<script type="module" src="game.js"></script>
+
+</body>
+</html>
+

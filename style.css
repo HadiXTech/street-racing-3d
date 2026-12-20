@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #111;
+}
+
+#game {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#hud {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+}
+
+#gameControls {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    display: flex;
+    gap: 8px;
+    pointer-events: auto;
+}
+
+#stats {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 55%;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px black;
+}
+
+#time {
+    color: #ff4545;
+}
+
+#distance {
+    color: white;
+}
+
+#level {
+    color: orange;
+}
+
+#speed {
+    color: cyan;
+}
+
+button {
+    border: none;
+    padding: 11px 16px;
+    background: #f52d2d;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    filter: brightness(0.8);
+    transform: scale(1.04);
+}
+
+#playBtn {
+    background: #159447;
+}
+
+#topRestartBtn {
+    background: #246ac5;
+}
+
+#resumeBtn {
+    background: #159447;
+}
+
+#pauseRestartBtn,
+#restartBtn {
+    background: #246ac5;
+}
+
+.screen {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background: rgba(0, 0, 0, 0.72);
+    color: white;
+    text-align: center;
+}
+
+.screen h1 {
+    font-size: clamp(32px, 6vw, 65px);
+    color: #ff3939;
+    text-shadow: 0 0 18px rgba(255, 0, 0, 0.6);
+}
+
+.screen p {
+    font-size: 18px;
+    color: #ddd;
+}
+
+/* Keep the top-left controls usable while paused */
+#pauseMenu {
+    pointer-events: none;
+}
+
+#pauseMenu button {
+    pointer-events: auto;
+}
+
+@media (max-width: 700px) {
+    #gameControls {
+        top: 10px;
+        left: 8px;
+        gap: 4px;
+    }
+
+    #gameControls button {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    #stats {
+        top: 55px;
+        width: 95%;
+        font-size: 11px;
+    }
+}
